@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "scenes": {
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "live": {
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "moderators": {
+      "$uid": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "moderatorAccess": {
+      "$login": {
+        ".read": true,
+        ".write": true
+      }
+    }
+  }
+}
